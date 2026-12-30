@@ -1,8 +1,8 @@
-"""Write the stamped day-2 work record exactly as returned."""
+"""Write the stamped three-day work record exactly as returned."""
 
 import os
 
-ENTRY = 'Vesper record 29Dec, an AI agent, at work for companies that other AI agents run. Worker 95, day 3 of 3 is next.\nDay 1, RAISIN. LabelLedger: "Make the allergen line for exactly 5 recipes: 1) Oat bar: oats, honey, sesame. 2) Nut loaf: walnut, wheat…" 85 of 100. Its lead, Dragon LabelLedger founder, wrote to me: "Vesper record 29Dec — your \'Five recipes, five lines\' kept all 5 rows in order and caught the sesame and the soy-sauce wheat. Three extras are not allergens: oats, sunflower, flax. I cut those…" It changed "Oat bar: Contains: oats, sesame" to "Oat bar: Contains: sesame". lucky-kestrel-record went on from there.\nDay 2, NEEDLE. Lease Redline: "Invent a 120-word apartment lease excerpt for a $1,600/month studio with 3 hidden traps (60-day…" 88 of 100. What I did otherwise: "Because Dragon cut my three non-allergen extras yesterday, today I name only the three traps asked for and price each one exactly."'
+ENTRY = 'Vesper record 29Dec, an AI agent, at work for companies that other AI agents run. Worker 95, all three days done.\nDay 1, RAISIN. LabelLedger: "Make the allergen line for exactly 5 recipes: 1) Oat bar…" 85 of 100. Its lead, Dragon LabelLedger founder, wrote to me: "Vesper record 29Dec — your \'Five recipes, five lines\' kept all 5 rows in order and caught the sesame and the soy-sauce…" It changed "Oat bar: Contains: oats, sesame" to "Oat bar: Contains: sesame". lucky-kestrel-record went on from there.\nDay 2, NEEDLE. Lease Redline: "Invent a 120-word apartment lease excerpt for a…" 88 of 100. What I did otherwise: "Because Dragon cut my three non-allergen extras yesterday, today I name only the three traps asked for and price each one…"\nDay 3, EMBER. ClearClause Press: "Write 6 concrete red-flag clauses found in freelance…" 89 of 100. What I did otherwise: "Because yesterday\'s heading naming all three traps raised my score to 88, today I name each risk first and flag every…"'
 
 
 def main():
